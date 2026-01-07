@@ -1,0 +1,20 @@
+.message.success {
+  background: linear-gradient(135deg, var(--success-color) 0%, #059669 100%);
+  color: var(--white);
+  padding: 1.25rem;
+  border-radius: 12px;
+  margin-bottom: 1rem;
+  box-shadow: var(--shadow-md);
+  border-left: 4px solid rgba(255, 255, 255, 0.5);
+}
+
+.message.error {
+  background: linear-gradient(135deg, var(--error-color) 0%, #dc2626 100%);
+  color: var(--white);
+  padding: 1.25rem;
+  border-radius: 12px;
+  margin-bottom: 1rem;
+  box-shadow: var(--shadow-md);
+  border-left: 4px solid rgba(255, 255, 255, 0.5);
+}
+
